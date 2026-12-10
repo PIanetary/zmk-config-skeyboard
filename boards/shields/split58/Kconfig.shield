@@ -1,4 +1,4 @@
 config shield_split_left
-  def_bool (shields_list_contains,split58_left)
+  def_bool (shields_list_contains,split_left)
 config shield_split_right
-  def_bool (shields_list_contains,split58_right)
+  def_bool (shields_list_contains,split_right)
