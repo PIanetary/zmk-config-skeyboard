@@ -1,0 +1,8 @@
+if shield_split_left
+  config skeyboard
+    default "split left"
+end if
+if shield_split_right
+  config skeyboard
+    default "split right"
+end if
